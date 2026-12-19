@@ -2,7 +2,7 @@
 
 最近 30 天企业官网新发布的测试方向的实习岗位，共 63 个，每天自动更新。
 
-最近更新：2026-12-18（北京时间）
+最近更新：2026-12-19（北京时间）
 
 > 一份简历批量投递这些岗位：[锦鲤求职 AI 自动网申](https://jinliqiuzhi.com/auto-apply.html?utm_source=github&utm_medium=readme_cta&utm_campaign=2027_qa_internship)，AI 帮你在企业官网填表，登录、验证码和最终提交由你本人确认。
 
@@ -52,9 +52,9 @@
 
 - [测试开发](#测试开发)（23）
 - [软件测试](#软件测试)（14）
-- [功能测试](#功能测试)（7）
-- [游戏测试](#游戏测试)（5）
+- [功能测试](#功能测试)（8）
 - [自动化测试](#自动化测试)（5）
+- [游戏测试](#游戏测试)（4）
 - [测试工程师](#测试工程师)（3）
 - [渗透测试](#渗透测试)（2）
 - [硬件测试](#硬件测试)（1）
@@ -111,6 +111,7 @@
 
 | 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
 |---|---|---|---|---|---|
+| 大众酷翼科技 | Hefei_Test Intern_43010083 | 合肥 | 2026-12-18 | — | [投递](https://jinliqiuzhi.com/jobs/1216393.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_qa_internship&utm_content=%E5%8A%9F%E8%83%BD%E6%B5%8B%E8%AF%95) |
 | 快手 | 支付测试实习生-【电商】 | 杭州 | 2026-12-07 | — | [投递](https://jinliqiuzhi.com/jobs/1196122.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_qa_internship&utm_content=%E5%8A%9F%E8%83%BD%E6%B5%8B%E8%AF%95) |
 | 锐明技术 | 测试实习生 | 深圳 | 2026-12-04 | — | [投递](https://jinliqiuzhi.com/jobs/1193526.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_qa_internship&utm_content=%E5%8A%9F%E8%83%BD%E6%B5%8B%E8%AF%95) |
 | 安徽均胜汽车 | 【Intern】AI测试与评测实习生 | — | 2026-12-02 | — | [投递](https://jinliqiuzhi.com/jobs/1187435.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_qa_internship&utm_content=%E5%8A%9F%E8%83%BD%E6%B5%8B%E8%AF%95) |
@@ -118,16 +119,6 @@
 | 千寻智能 | 【日常实习】脑身系统评测实习生 | 北京 | 2026-11-27 | — | [投递](https://jinliqiuzhi.com/jobs/1178738.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_qa_internship&utm_content=%E5%8A%9F%E8%83%BD%E6%B5%8B%E8%AF%95) |
 | 千寻智能 | 【日常实习】脑身系统评测实习生 | 北京 | 2026-11-27 | — | [投递](https://jinliqiuzhi.com/jobs/1178717.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_qa_internship&utm_content=%E5%8A%9F%E8%83%BD%E6%B5%8B%E8%AF%95) |
 | 亚信科技 | 软件测试技术类实习生_移动事业部 | 北京 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1164581.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_qa_internship&utm_content=%E5%8A%9F%E8%83%BD%E6%B5%8B%E8%AF%95) |
-
-## 游戏测试
-
-| 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
-|---|---|---|---|---|---|
-| 网易 | 游戏测试工程师（模拟生活类） | 上海 | 2026-12-11 | — | [投递](https://jinliqiuzhi.com/jobs/1204662.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_qa_internship&utm_content=%E6%B8%B8%E6%88%8F%E6%B5%8B%E8%AF%95) |
-| 网易 | 游戏测试工程师（日常实习生） | 杭州 | 2026-12-08 | — | [投递](https://jinliqiuzhi.com/jobs/1198488.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_qa_internship&utm_content=%E6%B8%B8%E6%88%8F%E6%B5%8B%E8%AF%95) |
-| 北京乐信圣文科技 | 【27届/28届可转正实习】游戏测试工程师 | 北京 | 2026-12-04 | — | [投递](https://jinliqiuzhi.com/jobs/1192430.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_qa_internship&utm_content=%E6%B8%B8%E6%88%8F%E6%B5%8B%E8%AF%95) |
-| 网易游戏 | 游戏测试工程师 | 杭州、上海、广州 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1168289.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_qa_internship&utm_content=%E6%B8%B8%E6%88%8F%E6%B5%8B%E8%AF%95) |
-| 字节跳动 | 模型评测工程师（游戏方向）实习生 - AI Platform | 上海 | 2026-11-19 | — | [投递](https://jinliqiuzhi.com/jobs/1154984.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_qa_internship&utm_content=%E6%B8%B8%E6%88%8F%E6%B5%8B%E8%AF%95) |
 
 ## 自动化测试
 
@@ -138,6 +129,15 @@
 | 广立微 | 测试实习生（上海） | 上海 | 2026-11-27 | — | [投递](https://jinliqiuzhi.com/jobs/1178772.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_qa_internship&utm_content=%E8%87%AA%E5%8A%A8%E5%8C%96%E6%B5%8B%E8%AF%95) |
 | 广立微 | 测试实习生（武汉） | 武汉 | 2026-11-27 | — | [投递](https://jinliqiuzhi.com/jobs/1178773.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_qa_internship&utm_content=%E8%87%AA%E5%8A%A8%E5%8C%96%E6%B5%8B%E8%AF%95) |
 | 麦格纳 | ADAS ASW Bench Test Intern | 上海 | 2026-11-26 | — | [投递](https://jinliqiuzhi.com/jobs/1175016.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_qa_internship&utm_content=%E8%87%AA%E5%8A%A8%E5%8C%96%E6%B5%8B%E8%AF%95) |
+
+## 游戏测试
+
+| 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
+|---|---|---|---|---|---|
+| 网易 | 游戏测试工程师（模拟生活类） | 上海 | 2026-12-11 | — | [投递](https://jinliqiuzhi.com/jobs/1204662.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_qa_internship&utm_content=%E6%B8%B8%E6%88%8F%E6%B5%8B%E8%AF%95) |
+| 网易 | 游戏测试工程师（日常实习生） | 杭州 | 2026-12-08 | — | [投递](https://jinliqiuzhi.com/jobs/1198488.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_qa_internship&utm_content=%E6%B8%B8%E6%88%8F%E6%B5%8B%E8%AF%95) |
+| 北京乐信圣文科技 | 【27届/28届可转正实习】游戏测试工程师 | 北京 | 2026-12-04 | — | [投递](https://jinliqiuzhi.com/jobs/1192430.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_qa_internship&utm_content=%E6%B8%B8%E6%88%8F%E6%B5%8B%E8%AF%95) |
+| 网易游戏 | 游戏测试工程师 | 杭州、上海、广州 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1168289.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_qa_internship&utm_content=%E6%B8%B8%E6%88%8F%E6%B5%8B%E8%AF%95) |
 
 ## 测试工程师
 
